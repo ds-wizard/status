@@ -8,8 +8,6 @@ sites:
     url: https://guide.ds-wizard.org
   - name: ideas.ds-wizard.org
     url: https://ideas.ds-wizard.org
-  - name: localize.ds-wizard.org
-    url: https://localize.ds-wizard.org
   - name: registry.ds-wizard.org
     url: https://registry.ds-wizard.org
   - name: changelog.ds-wizard.org
